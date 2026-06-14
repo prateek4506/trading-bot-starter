@@ -81,12 +81,12 @@
   },
   "api_server": {
     "enabled": true,
-    "listen_ip_address": "0.0.0.0",
+    "listen_ip_address": "127.0.0.1",
     "listen_port": 8080,
     "verbosity": "error",
     "enable_openapi": false,
-    "jwt_secret_key": "paper-local-change-me",
-    "ws_token": "paper-local-change-me",
+    "jwt_secret_key": "paper-local-change-me-please-rotate-before-live",
+    "ws_token": "paper-local-change-me-please-rotate-before-live",
     "CORS_origins": [],
     "username": "paper",
     "password": "paper-change-me"

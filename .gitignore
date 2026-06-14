@@ -1,4 +1,6 @@
 .env
+.venv/
+.freqtrade.pid
 *.log
 *.sqlite
 *.sqlite-*

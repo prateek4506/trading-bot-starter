@@ -45,10 +45,11 @@ Docs:
 ```bash
 cd ~/Documents/trading-bot-starter
 make init
+make install
 make check
 make download
 make backtest
-make trade
+make start
 ```
 
 The local Freqtrade API/UI endpoint is:
@@ -58,6 +59,14 @@ http://127.0.0.1:8080
 ```
 
 Default local credentials are in `user_data/config.paper.json`.
+
+Runtime commands:
+
+```bash
+make status
+make logs
+make stop
+```
 
 ## Strategy
 
