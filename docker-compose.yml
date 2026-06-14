@@ -1,0 +1,15 @@
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade:stable
+    container_name: trading-bot-starter
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./user_data:/freqtrade/user_data
+    ports:
+      - "127.0.0.1:8080:8080"
+    command: >
+      trade
+      --config /freqtrade/user_data/config.paper.json
+      --strategy SafeTrendLongShort
